@@ -1,34 +1,99 @@
 .warning {
-    display: grid;
-    place-content: center;
-    position: fixed;
-    height: 100vh;
-    width: 100vw;
-    z-index: 9999;
-    background: var(--lch-transparent-grey);
-    transition: opacity 0.5s ease-in-out, visibility 0.5s;
+  display: grid;
+  place-content: center;
+  position: fixed;
+  height: 100vh;
+  width: 100vw;
+  z-index: 9999;
+  background: var(--lch-transparent-grey);
+  transition:
+    opacity 0.5s ease-in-out,
+    visibility 0.5s;
 }
 
 .warning-content {
-    padding: 2rem;
-    background: var(--lch-white);
-    transition: transform 0.5s ease-in-out, opacity 0.5s;
-    border-radius: 0.75rem;
+  padding: 2rem;
+  background: var(--lch-white);
+  transition:
+    transform 0.5s ease-in-out,
+    opacity 0.5s;
+  border-radius: 0.75rem;
 }
 
 .warning.dismiss {
-    opacity: 0;
-    visibility: hidden;
-    transition-delay: 0.2s;
+  opacity: 0;
+  visibility: hidden;
+  transition-delay: 0.2s;
 }
 
 .warning.dismiss .warning-content {
-    transform: translateX(-100vw);
-    opacity: 0;
+  transform: translateX(-100vw);
+  opacity: 0;
 }
 
+/* HOLIDAYS */
+
+.oh-holidays {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 1.5rem 1rem;
+  background: #faf6ea;
+  border: 1px solid #e3dcc6;
+  border-radius: 12px;
+  text-align: center;
+  color: #2b2b2b;
+  font-family: inherit;
+}
+.oh-holidays h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.oh-holidays table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #c9c4b3;
+  border-radius: 8px;
+  background: #fffdf6;
+}
+.oh-holidays th,
+.oh-holidays td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d8d3c2;
+  font-size: 1rem;
+}
+.oh-holidays th {
+  text-align: left;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.oh-holidays td {
+  text-align: center;
+}
+.oh-holidays .closed td {
+  color: #8a3b3b;
+}
+.oh-holidays p {
+  margin: 1rem 0 0;
+  font-weight: 500;
+}
+@media (max-width: 480px) {
+  .oh-holidays th,
+  .oh-holidays td {
+    padding: 0.4rem 0.4rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* BUTTON */
+
 .btn-agree {
-    padding: 0.5rem;
-    border-radius: 0.75rem;
-    box-shadow: 1px 1px 1px var(--lch-transparent-grey);
+  /* default: 0.5rem */
+  padding: 0.6rem;
+  border-radius: 0.75rem;
+  box-shadow: 1px 1px 1px var(--lch-transparent-grey);
+  background-color: var(--lch-brand-red);
+  color: var(--lch-white);
+  font-weight: 500;
 }
