@@ -91,6 +91,7 @@
 .btn-agree {
   /* default: 0.5rem */
   padding: 0.6rem;
+  margin-top: 1rem;
   border-radius: 0.75rem;
   box-shadow: 1px 1px 1px var(--lch-transparent-grey);
   background-color: var(--lch-brand-red);
